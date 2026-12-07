@@ -115,7 +115,7 @@ ProjectPCV/
 ├── gameover_bgm.wav
 └── aAsianNinja.ttf
 ```
-# 🚀 Cara Menjalankan Program
+# Cara Menjalankan Program
 ### 1. Install Dependencies
 Buka terminal atau command prompt Anda, lalu instal library Python yang dibutuhkan:
 
@@ -130,7 +130,7 @@ Eksekusi file Python tersebut:
 Bash
 python ProjectPCV.py
 
-# 🎮 Cara Bermain
+# Cara Bermain
 Buka dan jalankan program.
 
 Klik level kesulitan pada layar Main Menu (Level 1, 2, atau 3).
